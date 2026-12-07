@@ -264,10 +264,10 @@ button:focus-visible {
   line-height: 1.75;
 }
 
-      /* ---------- PROJECT CARDS (1 x 3 grid) ---------- */
+      /* ---------- PROJECT CARDS ---------- */
       .cards {
        display: grid;
-       grid-template-columns: repeat(3, minmax(0, 1fr));
+       grid-template-columns: repeat(2, minmax(0, 1fr));
        gap: 20px;
       }
 
@@ -777,6 +777,19 @@ button:focus-visible {
 
 
       
+      .project-link {
+        display: inline-block;
+        margin-top: 18px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: #2c3e50;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+      }
+      .project-link:hover { background: #3f5870; }
+      .satellite-preview { background-color: #173e38; }
     </style>
   </head>
 
@@ -922,7 +935,7 @@ button:focus-visible {
   </div>
 
   <div class="highlight">
-    <strong>3</strong>
+    <strong>4</strong>
     <span>Featured Projects</span>
   </div>
 
@@ -1043,6 +1056,24 @@ button:focus-visible {
       <!-- ---------- TAB 3: PROJECTS ---------- -->
       <div id="projects" class="tab-content">
         <div class="cards">
+          <!-- Featured deep learning project -->
+<div class="card">
+  <div class="card-photo satellite-preview" style="background-image: url('satellite-reliability-preview.png')">
+    <span>Python · PyTorch · Model Reliability</span>
+  </div>
+  <div class="card-text">
+    <h3>Satellite Reliability Study</h3>
+    <span class="project-date">December 2026 · McGill MGSC 673</span>
+    <ul class="project-points">
+      <li>Studied how image detail loss affects satellite land-cover classification using EuroSAT.</li>
+      <li>Compared a small CNN, frozen ResNet-18 features, and standard versus augmented fine-tuning.</li>
+      <li>Evaluated macro F1, class-level errors, calibration and uncertainty-based human review.</li>
+      <li>Built an interactive research page with paired images, model outputs and a review queue.</li>
+    </ul>
+    <a class="project-link" href="/satellite-reliability/">Explore project <span aria-hidden="true">→</span></a>
+  </div>
+</div>
+
           <!-- CARD 1 -->
 <div class="card">
   <div
